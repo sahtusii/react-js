@@ -87,12 +87,12 @@ export default function App() {
 
   function downloadResume() {
     // Create a small text resume blob and download it (demo)
-    const text = `Jane Doe\nFrontend Developer\n\nExperience\n- Built production React apps\n- Passionate about UI/UX\n\nContact: you@example.com`;
+    const text = `Salman Olanrewaju\nFull-Stack Developer\n\nExperience\n- Built production React apps\n- Passionate about learning new technologies\n\nContact: salmanolanrewajuisreal@gmail.com\nThanks for viewing my resume!`;
     const blob = new Blob([text], { type: "text/plain" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = "Jane_Doe_Resume.txt";
+    a.download = "Salman_Olanrewaju_Resume.txt";
     a.click();
     URL.revokeObjectURL(url);
   }
@@ -248,8 +248,8 @@ export default function App() {
               className="icon-btn"
               title="Copy email"
               onClick={() => {
-                navigator.clipboard?.writeText("you@example.com");
-                alert("Email copied to clipboard: you@example.com");
+                navigator.clipboard?.writeText("salmanolanrewajuisreal@gmail.com");
+                alert("Email copied to clipboard: salmanolanrewajuisreal@gmail.com");
               }}
             >
               <Mail size={18} />
